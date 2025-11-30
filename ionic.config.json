@@ -1,0 +1,7 @@
+{
+  "name": "myCrypto",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
